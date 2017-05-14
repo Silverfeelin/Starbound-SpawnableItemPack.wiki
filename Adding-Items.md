@@ -62,7 +62,7 @@ Now that you have the patch file, it is time to make the Spawnable Item Pack use
 2. Copy or move the patch file into the root of this mod folder.
 3. Create or open the `.metadata` or `_metadata` file.
     * If you're creating a new metadata file, see [Modding:Basics](http://starbounder.org/Modding:Basics) on the Starbounder wiki.
-4. Add `SpawnableItemPack` as a dependency. It is recommended to add the mod under `includes`, but you can also add it under `requires`. Ignoring the other data, your metadata file should now contain:  
+4. Add `SpawnableItemPack` as a dependency in the metadata file. It is recommended to add the mod under `includes`, but you can also add it under `requires`. Ignoring the other data, your metadata file should now contain:  
 ```json
 "includes" : [
   "SpawnableItemPack"
