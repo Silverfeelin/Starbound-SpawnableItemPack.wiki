@@ -18,7 +18,7 @@ This page will show you how to create a patch that adds the items from any mod o
 
 To make a patch file, you'll need the following:
 
-**- Spawnable Item Fetcher** *(Requires [.NET Framework 4.5](https://www.microsoft.com/en-us/download/details.aspx?id=30653))*
+**Spawnable Item Fetcher** *(Requires [.NET Framework 4.5](https://www.microsoft.com/en-us/download/details.aspx?id=30653))*
 
 You can find the tool in the [source code](https://github.com/Silverfeelin/Starbound-SpawnableItemPack/archive/master.zip) (`/SpawnableItemFetcher/build/`). Make sure to unpack all files at this location to the same folder.  
 It is not included on the release page as it's not part of the actual mod. 
@@ -26,7 +26,7 @@ It is not included on the release page as it's not part of the actual mod.
 | ![Unpacked application files](https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/wiki/fetcher-files.png) |
 |---|
 
-**- Unpacked Mod**
+**Unpacked Mod**
 
 The mod you're trying to make a patch for should be unpacked. If you have a packed mod, please [unpack it](http://community.playstarbound.com/threads/how-to-successfully-pack-and-unpack-pak-files.66649/) first.
 
@@ -35,7 +35,6 @@ You can find Frackin' Universe by Sayter here: https://github.com/sayterdarkwynd
 
 | ![Mod folder contents](https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/wiki/fetcher-mods.png) |
 |---|
-
 
 ### Creating the Patch
 
@@ -50,6 +49,9 @@ You can find Frackin' Universe by Sayter here: https://github.com/sayterdarkwynd
 "SpawnableItemFetcher.exe" "C:\Steam\steamapps\common\Starbound\mods\FrackinUniverse-5.1.8" "C:\Program Files\SpawnableItemFetcher\sipCustomItems.json.patch"
 ```
 4. Save and run the batch file. It will scan the assets until `Press any key to exit...` appears on the screen. The patch file can now be found at the location specified earlier.
+    * If the target file already exists, you will be asked to overwrite the file. Simply press `1` to overwrite, or any other key to cancel.
+
+![Generation progress](https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/wiki/fetcher-console.png)
 
 ### Applying the Patch
 
@@ -66,6 +68,9 @@ Now that you have the patch file, it is time to make the Spawnable Item Pack use
   "SpawnableItemPack"
 ]
 ```
+
+| ![Applied patch](https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/wiki/fetcher-patched.png) |
+|---|
 
 You should now see the items in the Spawnable Item Pack. If you had your game open, make sure to restart it first.
 
