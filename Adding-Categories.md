@@ -23,7 +23,7 @@ Categories are added in groups. Each group has a label above the category button
 First, create the file `categories.config.patch` in the `sipMods` folder.  
 `/Starbound/mods/SIP-CategoryAddOn/sipMods/categories.config.patch`
 
-As this is a patch, we'll start with an empty array of patches.
+As this is a patch, we'll start with an empty array of patch operations.
 
 ```json
 []
