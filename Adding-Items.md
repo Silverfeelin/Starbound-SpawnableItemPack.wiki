@@ -60,17 +60,15 @@ Now that you have the patch file, it is time to make the Spawnable Item Pack use
 1. Create or open a mod folder. It is recommended to create a new mod folder for the patch.
     * Do not put the patch file in the Spawnable Item Pack mod.
 2. Copy or move the patch file into the root of this mod folder.
-3. Create or open the `.metadata` or `_metadata` file.
+3. Make sure the patch file name is `sipCustomItems.json.patch`.
+4. Create or open the `.metadata` or `_metadata` file.
     * If you're creating a new metadata file, see [Modding:Basics](http://starbounder.org/Modding:Basics) on the Starbounder wiki.
-4. Add `SpawnableItemPack` as a dependency in the metadata file. It is recommended to add the mod under `includes`, but you can also add it under `requires`. Ignoring the other data, your metadata file should now contain:  
+5. Add `SpawnableItemPack` as a dependency in the metadata file. It is recommended to add the mod under `includes`, but you can also add it under `requires`. Ignoring the other data, your metadata file should now contain:  
 ```json
 "includes" : [
   "SpawnableItemPack"
 ]
 ```
-
-| ![Applied patch](https://raw.githubusercontent.com/Silverfeelin/Starbound-SpawnableItemPack/master/wiki/fetcher-patched.png) |
-|---|
 
 You should now see the items in the Spawnable Item Pack. If you had your game open, make sure to restart it first.
 
