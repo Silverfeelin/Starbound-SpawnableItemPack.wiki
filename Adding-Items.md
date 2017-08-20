@@ -11,7 +11,6 @@ This page will show you how to create a patch that adds the items from any mod o
 
 * If the first item in your patch doesn't exist in-game, no items from the patch will be loaded. If the first item does exist, every item (including other items that don't exist) will be loaded. This is done to keep the load timers lower than they could or should be.
 * Not all item categories can be determined. Mod-specific categories are not supported.
-* The preview image is usually guessed; some preview images will look off in-game.
 * Duplicate items are not filtered out. If mods overwrite existing items (or items also present in other mods), these items will be listed twice.
 
 ### Requirements
