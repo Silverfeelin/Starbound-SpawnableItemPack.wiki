@@ -32,8 +32,6 @@ The mod you're trying to make a patch for should be unpacked. If you have a pack
 On this page, Frackin' Universe 5.1.8 is used as an example.  
 You can find Frackin' Universe by Sayter here: https://github.com/sayterdarkwynd/FrackinUniverse
 
-|---|
-
 ### Creating the Patch
 
 1. Open the `create_patch.bat` file in a text editor.
